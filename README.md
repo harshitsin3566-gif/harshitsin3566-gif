@@ -33,6 +33,7 @@
 
 ## ☁️ Learning
 
+- Completed the JPMorgan Chase Advanced Software Engineering job simulation on Forage ([forage-midas](https://github.com/harshitsin3566-gif/forage-midas))
 - Completed 10 Google Cloud Skills Boost badges (Gemini, Vision API, Speech API, IAM, Compute and more). [See profile](https://www.skills.google/public_profiles/6f449a8b-5d87-495c-8f97-4afbce696270)
 
 ## 📊 GitHub stats
@@ -41,5 +42,13 @@
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=harshitsin3566-gif&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshitsin3566-gif&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
+
+## 🐍 Contribution graph
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harshitsin3566-gif/harshitsin3566-gif/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/harshitsin3566-gif/harshitsin3566-gif/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/harshitsin3566-gif/harshitsin3566-gif/output/github-snake.svg" />
+</picture>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:22C55E&height=100&section=footer" width="100%" alt="footer" />
