@@ -1,15 +1,45 @@
-# 💫 About Me:
-I'm Currently studing in ABV-IITM Gwalior as a Btech student , pursuing the branch Mathematics and scientific computing . I am interested in ai ml and web dev currently learning everthing at its peak possible 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:22C55E&height=200&section=header&text=Harshit%20Singh&fontSize=48&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Python%20%C2%B7%20AI%2FML%20%C2%B7%20Open%20Source&descAlignY=60&descSize=18" width="100%" alt="Harshit Singh header" />
 
+<p align="center">
+  <a href="https://github.com/harshitsin3566-gif"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=700&color=22C55E&center=true&vCenter=true&width=640&lines=B.Tech+Student+at+ABV-IIITM+Gwalior;Python+Developer;AI+%2F+ML+Learner;Open+Source+Contributor" alt="Typing SVG" /></a>
+</p>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=harshitsin3566-gif&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=harshitsin3566-gif&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=harshitsin3566-gif&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p align="center">
+  <a href="https://www.linkedin.com/in/harshit-singh-b710b4381/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.skills.google/public_profiles/6f449a8b-5d87-495c-8f97-4afbce696270"><img src="https://img.shields.io/badge/Google_Skills-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Skills" /></a>
+</p>
 
----
-[![](https://visitcount.itsvg.in/api?id=harshitsin3566-gif&icon=0&color=0)](https://visitcount.itsvg.in)
+## 🚀 About me
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- 🎓 B.Tech in Mathematics & Scientific Computing at ABV-IIITM Gwalior
+- 🤖 Learning AI and machine learning, with notes and code in [Learning-AI-](https://github.com/harshitsin3566-gif/Learning-AI-) and [ML_Learning](https://github.com/harshitsin3566-gif/ML_Learning)
+- 🌱 Contributing to open source and aiming for Google Summer of Code 2027
+- 🎵 Built a [music player UI](https://github.com/harshitsin3566-gif/music-player-ui) with HTML and CSS
+
+## 🤝 Open source
+
+- [mosaico-labs/mosaico #1112](https://github.com/mosaico-labs/mosaico/pull/1112): docs audit fixes across the Python SDK docs. Approved by a maintainer, still open and waiting on the contributor agreement (CLA) before merge.
+
+## 🛠 Tech stack
+
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+
+## ☁️ Learning
+
+- Completed 10 Google Cloud Skills Boost badges (Gemini, Vision API, Speech API, IAM, Compute and more). [See profile](https://www.skills.google/public_profiles/6f449a8b-5d87-495c-8f97-4afbce696270)
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=harshitsin3566-gif&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshitsin3566-gif&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:22C55E&height=100&section=footer" width="100%" alt="footer" />
