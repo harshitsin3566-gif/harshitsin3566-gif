@@ -18,7 +18,7 @@
 
 ## 🤝 Open source
 
-- [mosaico-labs/mosaico #1112](https://github.com/mosaico-labs/mosaico/pull/1112): docs audit fixes across the Python SDK docs. Approved by a maintainer, still open and waiting on the contributor agreement (CLA) before merge.
+- [mosaico-labs/mosaico #1112](https://github.com/mosaico-labs/mosaico/pull/1112): docs audit fixes across the Python SDK docs. Merged on December 4, 2026.
 
 ## 🛠 Tech stack
 
