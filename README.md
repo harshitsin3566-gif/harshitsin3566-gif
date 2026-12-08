@@ -15,6 +15,7 @@
 - 🤖 Learning AI and machine learning, with notes and code in [Learning-AI-](https://github.com/harshitsin3566-gif/Learning-AI-) and [ML_Learning](https://github.com/harshitsin3566-gif/ML_Learning)
 - 🌱 Contributing to open source and aiming for Google Summer of Code 2027
 - 🎵 Built a [music player UI](https://github.com/harshitsin3566-gif/music-player-ui) with HTML and CSS
+- 💻 Built an [AI code reviewer](https://github.com/harshitsin3566-gif/ai-github-code-reviewer) with React, FastAPI and the Grok API
 
 ## 🤝 Open source
 
@@ -36,6 +37,10 @@
 
 - Completed the JPMorgan Chase Advanced Software Engineering job simulation on Forage ([forage-midas](https://github.com/harshitsin3566-gif/forage-midas))
 - Completed 10 Google Cloud Skills Boost badges (Gemini, Vision API, Speech API, IAM, Compute and more). [See profile](https://www.skills.google/public_profiles/6f449a8b-5d87-495c-8f97-4afbce696270)
+
+## 🏆 Achievements
+
+- ⚡ Earned GitHub's [Quickdraw](https://github.com/harshitsin3566-gif?tab=achievements) achievement for closing an issue or pull request within 5 minutes of opening it
 
 ## 📊 GitHub stats
 
