@@ -20,7 +20,6 @@
 
 - [mosaico-labs/mosaico #1112](https://github.com/mosaico-labs/mosaico/pull/1112): docs audit fixes across the Python SDK docs. Merged on December 4, 2026.
 - [TheAlgorithms/Python #15840](https://github.com/TheAlgorithms/Python/pull/15840): fix for an off-by-one in num_digits_fast near powers of 10. Open, awaiting review.
-- [BerriAI/litellm #56872](https://github.com/BerriAI/litellm/pull/56872): docs fix for 404 provider and cosign links in the README. Open, awaiting review.
 
 ## 🛠 Tech stack
 
