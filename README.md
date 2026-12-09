@@ -42,6 +42,7 @@
 ## 🏆 Achievements
 
 - ⚡ Earned GitHub's [Quickdraw](https://github.com/harshitsin3566-gif?tab=achievements) achievement for closing an issue or pull request within 5 minutes of opening it
+- 🦈 Earned GitHub's [Pull Shark](https://github.com/harshitsin3566-gif?tab=achievements) achievement for merged pull requests
 
 ## 📊 GitHub stats
 
