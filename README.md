@@ -17,6 +17,11 @@
 - 🎵 Built a [music player UI](https://github.com/harshitsin3566-gif/music-player-ui) with HTML and CSS
 - 💻 Built an [AI code reviewer](https://github.com/harshitsin3566-gif/ai-github-code-reviewer) with React, FastAPI and the Grok API
 
+## 🔬 Research
+
+- 🔬 [Decadal SST variability along the 150 W Pacific section](https://github.com/harshitsin3566-gif/utrip-ocean-decadal-sst): Python analysis of NOAA ERSST v5, separating the decade-scale signal from year-to-year noise
+- 🌌 [Toy 2D structure formation and generative model](https://github.com/harshitsin3566-gif/utrip-cosmo-genmodel): Zel'dovich-approximation cosmic web plus a small NumPy VAE that generates new fields, checked against the power spectrum
+
 ## 🤝 Open source
 
 - [mosaico-labs/mosaico #1112](https://github.com/mosaico-labs/mosaico/pull/1112): docs audit fixes across the Python SDK docs. Merged on December 4, 2026.
