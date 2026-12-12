@@ -4,7 +4,7 @@
   <a href="https://github.com/harshitsin3566-gif"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=700&color=22C55E&center=true&vCenter=true&width=640&lines=B.Tech+Student+at+ABV-IIITM+Gwalior;Python+Developer;AI+%2F+ML+Learner;Open+Source+Contributor" alt="Typing SVG" /></a>
 </p>
 <p align="center">
-  <img src="assets/terminal.gif" alt="terminal" width="100%" />
+  <img src="assets/terminal.svg" alt="terminal" width="100%" />
 </p>
 
 <p align="center">
