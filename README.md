@@ -3,9 +3,13 @@
 <p align="center">
   <a href="https://github.com/harshitsin3566-gif"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=700&color=22C55E&center=true&vCenter=true&width=640&lines=B.Tech+Student+at+ABV-IIITM+Gwalior;Python+Developer;AI+%2F+ML+Learner;Open+Source+Contributor" alt="Typing SVG" /></a>
 </p>
+<p align="center">
+  <img src="assets/terminal.gif" alt="terminal" width="100%" />
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/harshit-singh-b710b4381/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://instagram.com/hrrsshhtt"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://www.skills.google/public_profiles/6f449a8b-5d87-495c-8f97-4afbce696270"><img src="https://img.shields.io/badge/Google_Skills-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Skills" /></a>
 </p>
 
