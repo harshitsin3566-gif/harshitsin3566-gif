@@ -29,7 +29,11 @@
 ## 🤝 Open source
 
 - [mosaico-labs/mosaico #1112](https://github.com/mosaico-labs/mosaico/pull/1112): docs audit fixes across the Python SDK docs. Merged on December 4, 2026.
+- [pymc-devs/pymc #8720](https://github.com/pymc-devs/pymc/pull/8720): pad ragged SMC sample_stats so they can be saved to netcdf. Open, awaiting review.
 - [TheAlgorithms/Python #15840](https://github.com/TheAlgorithms/Python/pull/15840): fix for an off-by-one in num_digits_fast near powers of 10. Open, awaiting review.
+- [TESIIITM/TES-Website #104](https://github.com/TESIIITM/TES-Website/pull/104): larger tap areas on mobile for the contribution guide and back-to-top button. Open, awaiting review.
+- [gaurjin/omna-plugin #148](https://github.com/gaurjin/omna-plugin/pull/148): added a fingerprint entry to the glossary. Merged on December 12, 2026.
+- [DivyashreeR008/CyberShield #43](https://github.com/DivyashreeR008/CyberShield/pull/43): CI now runs typecheck, tests and build on pull requests. Merged on December 12, 2026.
 - Registered contributor, [Social Winter of Code Season 7](https://www.swoc.in)
 
 ## 🛠 Tech stack
