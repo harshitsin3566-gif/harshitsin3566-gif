@@ -25,6 +25,7 @@
 
 - 🔬 [Decadal SST variability along the 150 W Pacific section](https://github.com/harshitsin3566-gif/utrip-ocean-decadal-sst): Python analysis of NOAA ERSST v5, separating the decade-scale signal from year-to-year noise
 - 🌌 [Toy 2D structure formation and generative model](https://github.com/harshitsin3566-gif/utrip-cosmo-genmodel): Zel'dovich-approximation cosmic web plus a small NumPy VAE that generates new fields, checked against the power spectrum
+- 📝 Applied to the [UTRIP 2027](https://www.s.u-tokyo.ac.jp/en/utrip/) summer research internship at the University of Tokyo (application submitted, December 2026; results in spring 2027)
 
 ## 🤝 Open source
 
@@ -34,7 +35,12 @@
 - [gaurjin/omna-plugin #148](https://github.com/gaurjin/omna-plugin/pull/148): added a fingerprint entry to the glossary. Merged on December 12, 2026.
 - [DivyashreeR008/CyberShield #43](https://github.com/DivyashreeR008/CyberShield/pull/43): CI now runs typecheck, tests and build on pull requests. Merged on December 12, 2026.
 - [DivyashreeR008/CyberShield #45](https://github.com/DivyashreeR008/CyberShield/pull/45): focus trap for dialogs and screen-reader announcements for toast messages. Merged on December 17, 2026.
+- [mosaico-labs/mosaico #1598](https://github.com/mosaico-labs/mosaico/pull/1598): skip hidden files and folders in the Watchdog scan. Open, awaiting review.
+- [kossiitkgp/KWoC-Frontend #303](https://github.com/kossiitkgp/KWoC-Frontend/pull/303): Languages Used card shows None when no listed file type matches, plus PHP, Dart and Markdown support. Open, awaiting review.
+- [TESIIITM/TES-Website #66](https://github.com/TESIIITM/TES-Website/issues/66): screen-reader labels for links that open a new tab. Assigned to me, in progress.
 - Registered contributor, [Social Winter of Code Season 7](https://www.swoc.in)
+- Contributor, [Kharagpur Winter of Code 2026](https://kwoc.kossiitkgp.org)
+- Accepted contributor, [Winter of Code Social 2026](https://woc.codesocial.tech)
 
 ## 🛠 Tech stack
 
